@@ -1,0 +1,14 @@
+{
+  "manifest_version": 3,
+  "name": "GitHub Username Availability Checker",
+  "version": "1.0.0",
+  "description": "Checks pasted GitHub username candidates from the Account settings page without submitting a rename.",
+  "content_scripts": [
+    {
+      "matches": ["https://github.com/settings/*"],
+      "js": ["checker.js"],
+      "css": ["checker.css"],
+      "run_at": "document_idle"
+    }
+  ]
+}
